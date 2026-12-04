@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "org.fineproxy/mcp",
+  "title": "FineProxy",
+  "description": "Buy, configure and monitor FineProxy datacenter proxies from an AI agent.",
+  "version": "1.0.0",
+  "websiteUrl": "https://fineproxy.org/developers/docs/mcp/",
+  "repository": {
+    "url": "https://github.com/fnprx/fineproxy-mcp-server",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://fineproxy.org/account_new/api/v1/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "FineProxy API key (starts with fb_) sent as a Bearer token. Create it in Dashboard → Settings → API keys.",
+          "isRequired": true,
+          "isSecret": true,
+          "value": "Bearer {fineproxy_api_key}",
+          "variables": {
+            "fineproxy_api_key": {
+              "description": "FineProxy API key, e.g. fb_xxxxxxxx",
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
