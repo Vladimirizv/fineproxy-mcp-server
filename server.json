@@ -6,7 +6,7 @@
   "version": "1.0.0",
   "websiteUrl": "https://fineproxy.org/developers/docs/mcp/",
   "repository": {
-    "url": "https://github.com/fnprx/fineproxy-mcp-server",
+    "url": "https://github.com/Vladimirizv/fineproxy-mcp-server",
     "source": "github"
   },
   "remotes": [
