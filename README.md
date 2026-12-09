@@ -9,7 +9,7 @@ Manage FineProxy datacenter proxies from Claude, Grok Build (formerly Cursor), V
 - **Registry name:** `org.fineproxy/mcp`
 - **Docs:** [fineproxy.org/developers/docs/mcp](https://fineproxy.org/developers/docs/mcp/)
 
-This is a hosted (remote) server: there is nothing to install or run locally. This repository holds the documentation and the [`server.json`](server.json) published to the [official MCP Registry](https://registry.modelcontextprotocol.io/).
+This is a hosted (remote) server: there is nothing to install or run locally. This repository holds the documentation and the [`server.json`](server.json) published to the [official MCP Registry](https://registry.modelcontextprotocol.io/?q=fineproxy).
 
 ## Quick start
 
